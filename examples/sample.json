@@ -1,0 +1,20 @@
+{
+  "project": "FileToMD",
+  "version": "1.0.0",
+  "description": "Lightweight file-to-Markdown conversion engine",
+  "features": [
+    "Zero core dependencies",
+    "Plugin-based architecture",
+    "Batch conversion",
+    "Multiple format support"
+  ],
+  "author": {
+    "name": "BlueEagle Team",
+    "website": "https://github.com/gitstq"
+  },
+  "supported_formats": {
+    "core": ["txt", "csv", "json", "xml", "html", "md"],
+    "optional": ["docx", "xlsx", "pdf"]
+  },
+  "license": "MIT"
+}
